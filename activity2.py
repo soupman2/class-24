@@ -1,0 +1,9 @@
+test={1,"hippopotomonstrosesquipedaliophobia",3.14159,True}
+print(test)
+print(type(test))
+number=[1,63,9,256,27,63,7,63,2,2,3,343,1,5,9,3]
+print(set(number))
+pi={3,1,4,1,5,9}
+print(pi)
+pi.pop()
+print(pi)
